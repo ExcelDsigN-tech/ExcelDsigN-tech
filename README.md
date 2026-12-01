@@ -46,7 +46,6 @@ I build with AI tools and I'm responsible for every change that ships under my n
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=ExcelDsigN-tech&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ## 🏅 Badges
-<div><a href="https://cloud.layer5.io/user/09695795-cf54-4783-8bf5-30563ff84b55?tab=badges&badge=first-design" alt="First Design" ><img width="175px" height="252px" src="https://badges.layer5.io/assets/badges/first-design/first-design.png" alt="First Design" /></a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup><a href="https://badges.layer5.io">Get your own badge</a></sup></div>
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
